@@ -1,0 +1,138 @@
+{
+  "" : {
+    "diagnostics" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/passmanager-master.dia",
+    "emit-module-dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/passmanager-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/passmanager-master-emit-module.dia",
+    "swift-dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/passmanager-master.swiftdeps"
+  },
+  "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanager/View/AppContainer.swift" : {
+    "const-values" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/AppContainer.swiftconstvalues",
+    "dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/AppContainer.d",
+    "diagnostics" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/AppContainer.dia",
+    "index-unit-output-path" : "/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/AppContainer.o",
+    "llvm-bc" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/AppContainer.bc",
+    "object" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/AppContainer.o",
+    "swift-dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/AppContainer.swiftdeps",
+    "swiftmodule" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/AppContainer~partial.swiftmodule"
+  },
+  "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanager/View/ContentView.swift" : {
+    "const-values" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanager/View/CreateVaultView.swift" : {
+    "const-values" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/CreateVaultView.swiftconstvalues",
+    "dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/CreateVaultView.d",
+    "diagnostics" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/CreateVaultView.dia",
+    "index-unit-output-path" : "/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/CreateVaultView.o",
+    "llvm-bc" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/CreateVaultView.bc",
+    "object" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/CreateVaultView.o",
+    "swift-dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/CreateVaultView.swiftdeps",
+    "swiftmodule" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/CreateVaultView~partial.swiftmodule"
+  },
+  "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanager/View/CryptoEngine.swift" : {
+    "const-values" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/CryptoEngine.swiftconstvalues",
+    "dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/CryptoEngine.d",
+    "diagnostics" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/CryptoEngine.dia",
+    "index-unit-output-path" : "/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/CryptoEngine.o",
+    "llvm-bc" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/CryptoEngine.bc",
+    "object" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/CryptoEngine.o",
+    "swift-dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/CryptoEngine.swiftdeps",
+    "swiftmodule" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/CryptoEngine~partial.swiftmodule"
+  },
+  "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanager/View/KeychainService.swift" : {
+    "const-values" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/KeychainService.swiftconstvalues",
+    "dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/KeychainService.d",
+    "diagnostics" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/KeychainService.dia",
+    "index-unit-output-path" : "/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/KeychainService.o",
+    "llvm-bc" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/KeychainService.bc",
+    "object" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/KeychainService.o",
+    "swift-dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/KeychainService.swiftdeps",
+    "swiftmodule" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/KeychainService~partial.swiftmodule"
+  },
+  "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanager/View/SplashView.swift" : {
+    "const-values" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/SplashView.swiftconstvalues",
+    "dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/SplashView.d",
+    "diagnostics" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/SplashView.dia",
+    "index-unit-output-path" : "/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/SplashView.o",
+    "llvm-bc" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/SplashView.bc",
+    "object" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/SplashView.o",
+    "swift-dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/SplashView.swiftdeps",
+    "swiftmodule" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/SplashView~partial.swiftmodule"
+  },
+  "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanager/View/UnlockView.swift" : {
+    "const-values" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/UnlockView.swiftconstvalues",
+    "dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/UnlockView.d",
+    "diagnostics" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/UnlockView.dia",
+    "index-unit-output-path" : "/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/UnlockView.o",
+    "llvm-bc" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/UnlockView.bc",
+    "object" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/UnlockView.o",
+    "swift-dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/UnlockView.swiftdeps",
+    "swiftmodule" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/UnlockView~partial.swiftmodule"
+  },
+  "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanager/View/VaultConfig.swift" : {
+    "const-values" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultConfig.swiftconstvalues",
+    "dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultConfig.d",
+    "diagnostics" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultConfig.dia",
+    "index-unit-output-path" : "/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultConfig.o",
+    "llvm-bc" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultConfig.bc",
+    "object" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultConfig.o",
+    "swift-dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultConfig.swiftdeps",
+    "swiftmodule" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultConfig~partial.swiftmodule"
+  },
+  "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanager/View/VaultHomeView.swift" : {
+    "const-values" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultHomeView.swiftconstvalues",
+    "dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultHomeView.d",
+    "diagnostics" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultHomeView.dia",
+    "index-unit-output-path" : "/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultHomeView.o",
+    "llvm-bc" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultHomeView.bc",
+    "object" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultHomeView.o",
+    "swift-dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultHomeView.swiftdeps",
+    "swiftmodule" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultHomeView~partial.swiftmodule"
+  },
+  "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanager/View/VaultStore.swift" : {
+    "const-values" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultStore.swiftconstvalues",
+    "dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultStore.d",
+    "diagnostics" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultStore.dia",
+    "index-unit-output-path" : "/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultStore.o",
+    "llvm-bc" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultStore.bc",
+    "object" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultStore.o",
+    "swift-dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultStore.swiftdeps",
+    "swiftmodule" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultStore~partial.swiftmodule"
+  },
+  "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanager/View/VaultStoreLive.swift" : {
+    "const-values" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultStoreLive.swiftconstvalues",
+    "dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultStoreLive.d",
+    "diagnostics" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultStoreLive.dia",
+    "index-unit-output-path" : "/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultStoreLive.o",
+    "llvm-bc" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultStoreLive.bc",
+    "object" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultStoreLive.o",
+    "swift-dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultStoreLive.swiftdeps",
+    "swiftmodule" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/VaultStoreLive~partial.swiftmodule"
+  },
+  "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanager/passmanagerApp.swift" : {
+    "const-values" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/passmanagerApp.swiftconstvalues",
+    "dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/passmanagerApp.d",
+    "diagnostics" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/passmanagerApp.dia",
+    "index-unit-output-path" : "/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/passmanagerApp.o",
+    "llvm-bc" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/passmanagerApp.bc",
+    "object" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/passmanagerApp.o",
+    "swift-dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/passmanagerApp.swiftdeps",
+    "swiftmodule" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/passmanager.build/Debug-iphoneos/passmanager.build/Objects-normal/arm64/passmanagerApp~partial.swiftmodule"
+  }
+}

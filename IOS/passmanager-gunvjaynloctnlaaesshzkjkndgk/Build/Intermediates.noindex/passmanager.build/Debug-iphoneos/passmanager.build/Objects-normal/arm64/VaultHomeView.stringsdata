@@ -1,0 +1,344 @@
+{
+  "source": "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanager/View/VaultHomeView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Vault",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 36
+        }
+      },
+      {
+        "comment": "",
+        "key": "No items yet",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 32
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sair",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 48
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nova Senha",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 218
+        }
+      },
+      {
+        "comment": "",
+        "key": "Detalhes",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 140
+        }
+      },
+      {
+        "comment": "",
+        "key": "Anotações",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 197
+        }
+      },
+      {
+        "comment": "",
+        "key": "Tags (separadas por vírgula)",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 203
+        }
+      },
+      {
+        "comment": "",
+        "key": "Título",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 141
+        }
+      },
+      {
+        "comment": "",
+        "key": "Usuário ou e‑mail",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 146
+        }
+      },
+      {
+        "comment": "",
+        "key": "Senha",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 158
+        }
+      },
+      {
+        "comment": "",
+        "key": "Senha",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 163
+        }
+      },
+      {
+        "comment": "",
+        "key": "Força: %@",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 190
+        }
+      },
+      {
+        "comment": "",
+        "key": "ex.: trabalho, e‑commerce",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 204
+        }
+      },
+      {
+        "comment": "",
+        "key": "Uma senha forte foi gerada automaticamente",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 212
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancelar",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 221
+        }
+      },
+      {
+        "comment": "",
+        "key": "Salvar",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 224
+        }
+      },
+      {
+        "comment": "",
+        "key": "Detalhes",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 270
+        }
+      },
+      {
+        "comment": "",
+        "key": "Usuário",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 274
+        }
+      },
+      {
+        "comment": "",
+        "key": "Copiar Usuário",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 282
+        }
+      },
+      {
+        "comment": "",
+        "key": "Senha",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 289
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ocultar",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 306
+        }
+      },
+      {
+        "comment": "",
+        "key": "Mostrar",
+        "location": {
+          "startingColumn": 60,
+          "startingLine": 306
+        }
+      },
+      {
+        "comment": "",
+        "key": "Copiar Senha",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 314
+        }
+      },
+      {
+        "comment": "",
+        "key": "Copiar usuário + senha",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 326
+        }
+      },
+      {
+        "comment": "",
+        "key": "Voltar",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 333
+        }
+      },
+      {
+        "comment": "",
+        "key": "Editar",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 340
+        }
+      },
+      {
+        "comment": "",
+        "key": "Editar Item",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 538
+        }
+      },
+      {
+        "comment": "",
+        "key": "Detalhes",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 454
+        }
+      },
+      {
+        "comment": "",
+        "key": "Anotações",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 517
+        }
+      },
+      {
+        "comment": "",
+        "key": "Tags (separadas por vírgula)",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 523
+        }
+      },
+      {
+        "comment": "",
+        "key": "Título",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 455
+        }
+      },
+      {
+        "comment": "",
+        "key": "Usuário ou e‑mail",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 460
+        }
+      },
+      {
+        "comment": "",
+        "key": "Senha",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 472
+        }
+      },
+      {
+        "comment": "",
+        "key": "Senha",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 477
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ocultar",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 491
+        }
+      },
+      {
+        "comment": "",
+        "key": "Mostrar",
+        "location": {
+          "startingColumn": 66,
+          "startingLine": 491
+        }
+      },
+      {
+        "comment": "",
+        "key": "Gerar Senha",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 501
+        }
+      },
+      {
+        "comment": "",
+        "key": "Força: %@",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 510
+        }
+      },
+      {
+        "comment": "",
+        "key": "ex.: trabalho, e‑commerce",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 524
+        }
+      },
+      {
+        "comment": "",
+        "key": "Uma senha forte foi gerada automaticamente",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 532
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancelar",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 541
+        }
+      },
+      {
+        "comment": "",
+        "key": "Salvar",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 544
+        }
+      }
+    ]
+  },
+  "version": 1
+}

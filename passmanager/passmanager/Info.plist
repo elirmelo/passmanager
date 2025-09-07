@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+    <!-- App Identity -->
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleName</key>
+    <string>$(PRODUCT_NAME)</string>
+    <key>CFBundleDisplayName</key>
+    <string>PassManager</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+
+    <!-- Version (set in Build Settings / General) -->
+    <key>CFBundleShortVersionString</key>
+    <string>$(MARKETING_VERSION)</string>
+    <key>CFBundleVersion</key>
+    <string>$(CURRENT_PROJECT_VERSION)</string>
+
+    <!-- Platform -->
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+
+    <!-- Default language and localizations -->
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleLocalizations</key>
+    <array>
+        <string>en</string>
+    </array>
+
+    <!-- Launch Screen -->
+    <key>UILaunchStoryboardName</key>
+    <string>LaunchScreen</string>
+    <key>UIStatusBarHidden</key>
+    <false/>
+
+    <!-- Privacy -->
+    <key>NSFaceIDUsageDescription</key>
+    <string>We use Face ID to securely unlock your vault.</string>
+
+    <!-- App Store export compliance -->
+    <key>ITSAppUsesNonExemptEncryption</key>
+    <false/>
+
+    <!-- UI appearance follows system (Light/Dark).
+         Uncomment to force:
+         <key>UIUserInterfaceStyle</key><string>Light</string> -->
+
+</dict>
+</plist>

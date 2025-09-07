@@ -1,0 +1,3 @@
+Target dependency graph (2 targets)
+Target 'passmanager' in project 'passmanager' (no dependencies)
+Target 'passmanager' in project 'passmanager' (no dependencies)

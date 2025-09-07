@@ -1,0 +1,69 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "35c3c1887ddcc1117812c80dfa7165c537dab3869a3fa855e3d29341b5f9edaf"
+    }
+  ],
+  "containerPath" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanager.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "arm64",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : false,
+      "platform" : "iphoneos",
+      "sdk" : "iphoneos18.5",
+      "sdkVariant" : "iphoneos",
+      "supportedArchitectures" : [
+        "arm64e",
+        "arm64v8",
+        "arm64",
+        "armv8"
+      ],
+      "targetArchitecture" : "arm64"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Products",
+      "derivedDataPath" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS",
+      "indexDataStoreFolderPath" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Index.noindex/PrecompiledHeaders",
+      "pchPath" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "synthesized" : {
+        "table" : {
+          "ASSETCATALOG_FILTER_FOR_DEVICE_MODEL" : "iPhone17,5",
+          "ASSETCATALOG_FILTER_FOR_DEVICE_OS_VERSION" : "18.5",
+          "ASSETCATALOG_FILTER_FOR_THINNING_DEVICE_CONFIGURATION" : "iPhone17,5",
+          "BUILD_ACTIVE_RESOURCES_ONLY" : "YES",
+          "CLANG_COVERAGE_MAPPING" : "YES",
+          "CLANG_PROFILE_DATA_DIRECTORY" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/ProfileData",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "YES",
+          "ONLY_ACTIVE_ARCH" : "YES",
+          "TARGET_DEVICE_IDENTIFIER" : "00008140-001575203482801C",
+          "TARGET_DEVICE_MODEL" : "iPhone17,5",
+          "TARGET_DEVICE_OS_VERSION" : "18.5",
+          "TARGET_DEVICE_PLATFORM_NAME" : "iphoneos"
+        }
+      }
+    }
+  },
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

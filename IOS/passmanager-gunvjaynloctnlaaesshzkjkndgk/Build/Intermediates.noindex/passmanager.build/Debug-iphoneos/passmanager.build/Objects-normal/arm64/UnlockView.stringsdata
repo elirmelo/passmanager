@@ -1,0 +1,104 @@
+{
+  "source": "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanager/View/UnlockView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Sua passphrase não sai do dispositivo.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 112
+        }
+      },
+      {
+        "comment": "",
+        "key": "Unlock Vault",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 25
+        }
+      },
+      {
+        "comment": "",
+        "key": "Digite sua passphrase ou use biometria",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "Passphrase",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 37
+        }
+      },
+      {
+        "comment": "",
+        "key": "••••••••",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 41
+        }
+      },
+      {
+        "comment": "",
+        "key": "••••••••",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 47
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ocultar passphrase",
+        "location": {
+          "startingColumn": 64,
+          "startingLine": 61
+        }
+      },
+      {
+        "comment": "",
+        "key": "Mostrar passphrase",
+        "location": {
+          "startingColumn": 87,
+          "startingLine": 61
+        }
+      },
+      {
+        "comment": "",
+        "key": "Colar do clipboard",
+        "location": {
+          "startingColumn": 53,
+          "startingLine": 70
+        }
+      },
+      {
+        "comment": "",
+        "key": "Desbloquear",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 90
+        }
+      },
+      {
+        "comment": "",
+        "key": "Face ID / Touch ID",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 100
+        }
+      },
+      {
+        "comment": "",
+        "key": "Resetar Cofre (DEV)",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 121
+        }
+      }
+    ]
+  },
+  "version": 1
+}

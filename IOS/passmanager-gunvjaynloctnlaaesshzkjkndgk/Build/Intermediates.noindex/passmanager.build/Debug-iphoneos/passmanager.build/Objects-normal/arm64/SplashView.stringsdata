@@ -1,0 +1,24 @@
+{
+  "source": "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanager/View/SplashView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "PassManager",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 25
+        }
+      },
+      {
+        "comment": "",
+        "key": "Oyster Enterprises",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 29
+        }
+      }
+    ]
+  },
+  "version": 1
+}

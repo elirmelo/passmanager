@@ -1,0 +1,15 @@
+{
+  "" : {
+    "dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Index.noindex/Build/Intermediates.noindex/passmanager.build/Debug-iphonesimulator/passmanagerUITests.build/Objects-normal/arm64/passmanagerUITests-master.d",
+    "diagnostics" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Index.noindex/Build/Intermediates.noindex/passmanager.build/Debug-iphonesimulator/passmanagerUITests.build/Objects-normal/arm64/passmanagerUITests-master.dia",
+    "emit-module-dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Index.noindex/Build/Intermediates.noindex/passmanager.build/Debug-iphonesimulator/passmanagerUITests.build/Objects-normal/arm64/passmanagerUITests-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Index.noindex/Build/Intermediates.noindex/passmanager.build/Debug-iphonesimulator/passmanagerUITests.build/Objects-normal/arm64/passmanagerUITests-master-emit-module.dia",
+    "swift-dependencies" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Index.noindex/Build/Intermediates.noindex/passmanager.build/Debug-iphonesimulator/passmanagerUITests.build/Objects-normal/arm64/passmanagerUITests-master.swiftdeps"
+  },
+  "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanagerUITests/passmanagerUITests.swift" : {
+
+  },
+  "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanagerUITests/passmanagerUITestsLaunchTests.swift" : {
+
+  }
+}

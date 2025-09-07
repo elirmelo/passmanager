@@ -1,0 +1,54 @@
+{
+  "buildCommand" : {
+    "command" : "prepareForIndexing",
+    "enableIndexBuildArena" : true,
+    "targets" : null
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "35c3c1887ddcc1117812c80dfa7165c537dab3869a3fa855e3d29341b5f9edaf"
+    },
+    {
+      "guid" : "35c3c1887ddcc1117812c80dfa7165c5145688aacbf54610f202edeb99cba973"
+    },
+    {
+      "guid" : "35c3c1887ddcc1117812c80dfa7165c5e934f8363f1f2d927cb5f76ad14d5d28"
+    }
+  ],
+  "containerPath" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanager.xcodeproj",
+  "continueBuildingAfterErrors" : true,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "indexbuild",
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Index.noindex/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Index.noindex/Build/Products",
+      "derivedDataPath" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS",
+      "indexDataStoreFolderPath" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Index.noindex/PrecompiledHeaders",
+      "indexRegularBuildIntermediatesPath" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Intermediates.noindex",
+      "indexRegularBuildProductsPath" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Build/Products",
+      "pchPath" : "/Users/elir/Documents/Oyster/Projects/005 PassManager/IOS/passmanager-gunvjaynloctnlaaesshzkjkndgk/Index.noindex/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "synthesized" : {
+        "table" : {
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "NO",
+          "ONLY_ACTIVE_ARCH" : "YES"
+        }
+      }
+    }
+  },
+  "qos" : "utility",
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

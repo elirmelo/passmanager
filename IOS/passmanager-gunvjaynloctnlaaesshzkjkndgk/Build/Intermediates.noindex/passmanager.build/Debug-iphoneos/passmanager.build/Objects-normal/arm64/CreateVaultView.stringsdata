@@ -1,0 +1,88 @@
+{
+  "source": "/Users/elir/Documents/Oyster/Projects/005 PassManager/passmanager/passmanager/View/CreateVaultView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Name",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 34
+        }
+      },
+      {
+        "comment": "",
+        "key": "Email",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 41
+        }
+      },
+      {
+        "comment": "",
+        "key": "Enable Face ID / Touch ID",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 87
+        }
+      },
+      {
+        "comment": "",
+        "key": "Create Your Vault",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "Register your account locally with a master passphrase.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 28
+        }
+      },
+      {
+        "comment": "",
+        "key": "New passphrase",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 51
+        }
+      },
+      {
+        "comment": "",
+        "key": "New passphrase",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 56
+        }
+      },
+      {
+        "comment": "",
+        "key": "Confirm passphrase",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 70
+        }
+      },
+      {
+        "comment": "",
+        "key": "Confirm passphrase",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 75
+        }
+      },
+      {
+        "comment": "",
+        "key": "Create Vault",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 96
+        }
+      }
+    ]
+  },
+  "version": 1
+}

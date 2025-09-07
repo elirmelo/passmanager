@@ -1,0 +1,13 @@
+Target dependency graph (8 targets)
+Target 'passmanagerUITests' in project 'passmanager' (no dependencies)
+Target 'passmanagerUITests' in project 'passmanager'
+➜ Explicit dependency on target 'passmanager' in project 'passmanager'
+Target 'passmanagerUITests' in project 'passmanager'
+➜ Explicit dependency on target 'passmanager' in project 'passmanager'
+Target 'passmanagerTests' in project 'passmanager' (no dependencies)
+Target 'passmanagerTests' in project 'passmanager'
+➜ Explicit dependency on target 'passmanager' in project 'passmanager'
+Target 'passmanagerTests' in project 'passmanager'
+➜ Explicit dependency on target 'passmanager' in project 'passmanager'
+Target 'passmanager' in project 'passmanager' (no dependencies)
+Target 'passmanager' in project 'passmanager' (no dependencies)
